@@ -12,6 +12,7 @@ The Awessem Gaming website, hosted free on GitHub Pages.
 - `.well-known/security.txt` - how to report a security problem (renew the Expires date once a year)
 - `.nojekyll` - lets GitHub Pages publish the .well-known folder (don't delete it)
 - `style.css` - the look of every page
+- `stars-far.png`, `stars-near.png` - the two star layers of the night sky behind every page (tiny tiles; the sky is light enough for phones)
 - `CNAME` - tells GitHub Pages to use awessem.com (don't delete it)
 
 To change text, edit the .html files in any text editor, commit and push in GitHub Desktop. The site updates in about a minute.
